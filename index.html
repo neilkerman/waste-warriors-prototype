@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Waste Warrior: Clean Freetown</title>
+
+  <!-- Fonts per spec -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">♻️</div>
+        <div class="brand-text">
+          <div class="brand-title">Waste Warrior</div>
+          <div class="brand-sub">Clean Freetown</div>
+        </div>
+      </div>
+      <div class="hud">
+        <div class="pill" title="Hearts"><span class="pill-ico">❤️</span><span id="hudHearts">5</span></div>
+        <div class="pill" title="XP"><span class="pill-ico">⚡</span><span id="hudXP">0</span></div>
+        <div class="pill" title="Points"><span class="pill-ico">💎</span><span id="hudPoints">0</span></div>
+      </div>
+    </header>
+
+    <!-- Screen stack -->
+    <main class="stage" id="stage" aria-live="polite"></main>
+
+    <!-- Persistent bottom navigation -->
+    <nav class="bottom-nav" role="navigation" aria-label="Primary">
+      <button class="nav-btn is-active" data-tab="map" id="tabMap">
+        <span class="nav-ico">🗺️</span><span class="nav-label">Map</span>
+      </button>
+      <button class="nav-btn" data-tab="dashboard" id="tabDashboard">
+        <span class="nav-ico">📊</span><span class="nav-label">Dashboard</span>
+      </button>
+      <button class="nav-btn" data-tab="profile" id="tabProfile">
+        <span class="nav-ico">🧑‍🚀</span><span class="nav-label">Profile</span>
+      </button>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
